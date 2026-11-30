@@ -1,0 +1,8 @@
+{
+    "sample_index": 0,
+    "true_class_index": 9,
+    "true_class": "Ankle boot",
+    "predicted_class_index": 9,
+    "predicted_class": "Ankle boot",
+    "confidence": 0.9852846264839172
+}

@@ -1,0 +1,8 @@
+{
+    "sample_index": 2,
+    "true_class_index": 1,
+    "true_class": "Trouser",
+    "predicted_class_index": 1,
+    "predicted_class": "Trouser",
+    "confidence": 0.9979690909385681
+}

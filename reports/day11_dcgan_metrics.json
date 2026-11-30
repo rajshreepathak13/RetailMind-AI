@@ -1,0 +1,15 @@
+{
+    "dataset": "Fashion-MNIST (bundled with Keras)",
+    "epochs": 4,
+    "latent_dim": 100,
+    "batch_size": 128,
+    "final_d_loss": 1.2718995809555054,
+    "final_g_loss": 0.9422416090965271,
+    "diversity": {
+        "n_samples": 64,
+        "mean_pairwise_distance": 22.87,
+        "distance_threshold": 5.0,
+        "unique_ish_from_sample_0": 63
+    },
+    "tensorflow_version": "2.21.0"
+}

@@ -1,0 +1,8 @@
+{
+    "sample_index": 1,
+    "true_class_index": 2,
+    "true_class": "Pullover",
+    "predicted_class_index": 2,
+    "predicted_class": "Pullover",
+    "confidence": 0.9990519881248474
+}
