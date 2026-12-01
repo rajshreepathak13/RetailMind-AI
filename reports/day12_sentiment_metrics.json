@@ -1,0 +1,83 @@
+{
+    "config": {
+        "dataset": "Amazon product reviews (amazon_polarity)",
+        "max_rows_read": 200000,
+        "sample_size": 60000,
+        "test_size": 12000,
+        "seed": 42,
+        "max_features": 100000,
+        "ngram_range": [
+            1,
+            2
+        ],
+        "stopword_source": "nltk",
+        "saved_model": "logreg",
+        "label_map": {
+            "0": "negative",
+            "1": "positive"
+        }
+    },
+    "metrics": {
+        "logreg": {
+            "accuracy": 0.90425,
+            "precision": 0.903107861060329,
+            "recall": 0.9056666666666666,
+            "f1": 0.9043854539402513,
+            "roc_auc": 0.9668562916666668,
+            "confusion_matrix": [
+                [
+                    5417,
+                    583
+                ],
+                [
+                    566,
+                    5434
+                ]
+            ]
+        },
+        "linear_svm": {
+            "accuracy": 0.91,
+            "precision": 0.9060746120831957,
+            "recall": 0.9148333333333334,
+            "f1": 0.9104329076132028,
+            "roc_auc": 0.967997388888889,
+            "confusion_matrix": [
+                [
+                    5431,
+                    569
+                ],
+                [
+                    511,
+                    5489
+                ]
+            ]
+        },
+        "logreg_report": {
+            "negative": {
+                "precision": 0.9053986294501086,
+                "recall": 0.9028333333333334,
+                "f1-score": 0.9041141617291163,
+                "support": 6000.0
+            },
+            "positive": {
+                "precision": 0.903107861060329,
+                "recall": 0.9056666666666666,
+                "f1-score": 0.9043854539402513,
+                "support": 6000.0
+            },
+            "accuracy": 0.90425,
+            "macro avg": {
+                "precision": 0.9042532452552188,
+                "recall": 0.90425,
+                "f1-score": 0.9042498078346838,
+                "support": 12000.0
+            },
+            "weighted avg": {
+                "precision": 0.9042532452552188,
+                "recall": 0.90425,
+                "f1-score": 0.9042498078346838,
+                "support": 12000.0
+            }
+        }
+    }
+}

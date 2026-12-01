@@ -418,5 +418,24 @@ metrics = evaluate_multi_horizon(model, X_test, y_test, scaler)
 - Previous days' modules are never modified by a later day.
 - Each day uses only the libraries taught that day.
 
+## Day 12: NLP and classical text processing
 
+**Objective:** stand up review analytics with a classical sentiment baseline, turning free-text reviews into signals about product issues and customer mood.
 
+**Data:** Amazon product reviews (Hugging Face `amazon_polarity`, or the Kaggle Amazon reviews CSV). Save an export as `data/amazon_polarity_train.csv` (not `train.csv`, which holds the Rossmann data from Days 9–10). Labels are normalised to 0 = negative, 1 = positive. The full training split has 3.6M reviews, so the code reads up to 200,000 rows and uses a class-balanced sample of 60,000 (both adjustable).
+
+**Approach:**
+- Cleaning pipeline: lowercase, strip noise (HTML, URLs, digits, punctuation), tokenize with NLTK, remove stopwords. Negations (`not`, `no`, `don't`, ...) are kept on purpose, because removing them would flip the meaning of "not good".
+- TF-IDF features (unigrams and bigrams, sublinear term frequency), fitted on the training split only.
+- Baselines: logistic regression and linear SVM, each a scikit-learn `Pipeline` (TF-IDF + classifier).
+- Evaluate accuracy, precision, recall, F1 and ROC-AUC on a stratified held-out split.
+- Surface the most informative terms per sentiment from the model coefficients, as product insight.
+- Persist the logistic regression pipeline. `predict_sentiment()` cleans raw reviews and predicts with it, so later days can upgrade the module with BERT behind the same interface.
+- Pre-trained word embeddings are optional in the brief and were skipped (they need libraries beyond scikit-learn and NLTK).
+
+**Outputs:**
+- `models/day12_sentiment_pipeline.joblib`
+- `reports/day12_sentiment_metrics.json`
+- `reports/day12_top_terms.json`
+- `reports/day12_confusion_matrix.png`
+- `reports/day12_top_terms.png`
