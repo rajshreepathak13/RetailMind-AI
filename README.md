@@ -439,3 +439,71 @@ metrics = evaluate_multi_horizon(model, X_test, y_test, scaler)
 - `reports/day12_top_terms.json`
 - `reports/day12_confusion_matrix.png`
 - `reports/day12_top_terms.png`
+## Day 13 — Classical review sentiment baseline
+
+Based on the first supplied instruction image:
+- Amazon review loading
+- NLTK text cleaning: lowercase, tokenise, remove noise and stopwords
+- TF-IDF vectorisation
+- Logistic Regression baseline
+- Evaluation and informative positive/negative terms
+- Persist the review-processing model for later upgrades
+
+Dataset in `data/`: one of `amazon_polarity_train.csv`, `amazon_polarity.csv`,
+`amazon_reviews.csv`, `amazon_reviews_train.csv`.
+
+Supported formats:
+- Hugging Face CSV: `label,title,content`
+- Kaggle headerless CSV: `polarity,title,text`
+
+Install:
+```bash
+python -m pip install scikit-learn nltk
+```
+
+Run:
+```bash
+python src/day13_sentiment.py
+```
+
+Outputs:
+- `models/day13_sentiment_baseline.joblib`
+- `reports/day13_sentiment_metrics.txt`
+## Day 14: LLM review summaries and support chatbot
+
+**Objective:** summarise review themes and answer customers with an LLM assistant, cutting response time and workload.
+
+**Data:** Amazon reviews from Day 12 (with a small built-in demo set as a fallback), plus a sample product catalog and store policies defined in the module. The catalog and policies are **illustrative sample data** for a fictional store and should be replaced with real ones. `amazon_polarity` has no product IDs, so reviews are assigned to catalog products by keyword as a stand-in.
+
+**Approach:**
+- Map-reduce summarisation: summarise small batches of reviews, then merge the batch summaries into one theme summary (positive themes, negative themes, suggested action).
+- A thin LLM client with one `complete()` method. Providers: Anthropic, OpenAI, a local Hugging Face Transformers model (no key), and an offline mock for testing the pipeline only (it is not an LLM). API keys are read from environment variables and never hard-coded.
+- A support chatbot that keeps conversation history and answers only from retrieved product and policy text, admitting when it does not know.
+- Prompt templates kept in one place so answers stay on-brand and grounded.
+- `AssistantModule` exposes summaries and chat as the first RetailMind assistant module.
+
+**Outputs:**
+- `reports/day14_review_summaries.json`
+- `reports/day14_chat_transcript.json`
+- `reports/day14_prompt_templates.json`
+- `reports/day14_product_catalog.json`
+- `reports/day14_run_metadata.json`
+
+## Day 15: Diffusion marketing images
+
+**Objective:** produce on-brand marketing visuals on demand with Stable Diffusion, reducing design cost and speeding up campaigns.
+
+**Data:** none. It uses pretrained Stable Diffusion v1.5 with prompts built from the Day 14 product catalog. The brief's `runwayml/stable-diffusion-v1-5` was taken down from Hugging Face, so the default is the community mirror `sd-legacy/stable-diffusion-v1-5` (override with the `SD_MODEL_ID` environment variable).
+
+**Approach:**
+- Load the pretrained pipeline with `diffusers` (GPU recommended; the code falls back to smaller images and fewer steps on CPU).
+- Template prompts from product metadata: category + style + setting, plus a fixed brand suffix.
+- Negative prompts and guidance scale to control quality and brand consistency, with comparison plots.
+- Fixed seeds and a prompt library, so approved assets can be reproduced from their stored recipe.
+- `CreativeModule` wraps generation, campaigns, approval and regeneration.
+
+**Outputs:**
+- `reports/day15_prompt_library.json`
+- `reports/day15_generation_metadata.json`
+- `reports/day15_images/` (generated images)
+- `reports/day15_negative_prompt_comparison.png`, `day15_guidance_sweep.png`, `day15_product_images.png`, `day15_campaign.png`, `day15_reproduction.png`
