@@ -1,0 +1,52 @@
+{
+    "sw-100": {
+        "product_id": "sw-100",
+        "product_name": "SoundWave Pro Wireless Headphones",
+        "n_reviews": 60,
+        "n_positive": 30,
+        "n_negative": 30,
+        "provider": "mock",
+        "n_batches": 4,
+        "summary": "Positive themes: headset, headphone, price, these, sound\nNegative themes: these, because, sound, use, well\nSuggested action: Review the negative themes above first. (offline mock summary, not an LLM)"
+    },
+    "pt-200": {
+        "product_id": "pt-200",
+        "product_name": "PageTurner E-Reader",
+        "n_reviews": 60,
+        "n_positive": 30,
+        "n_negative": 30,
+        "provider": "mock",
+        "n_batches": 4,
+        "summary": "Positive themes: book, kindle, good, read, story\nNegative themes: book, self, publishing, any, kindle\nSuggested action: Review the negative themes above first. (offline mock summary, not an LLM)"
+    },
+    "cm-300": {
+        "product_id": "cm-300",
+        "product_name": "ChargeMate 20K Power Bank",
+        "n_reviews": 60,
+        "n_positive": 30,
+        "n_negative": 30,
+        "provider": "mock",
+        "n_batches": 4,
+        "summary": "Positive themes: charger, adapter, great, work, swing\nNegative themes: laptop, there, front, doe, charger\nSuggested action: Review the negative themes above first. (offline mock summary, not an LLM)"
+    },
+    "hb-400": {
+        "product_id": "hb-400",
+        "product_name": "HomeBrew 12-Cup Coffee Maker",
+        "n_reviews": 60,
+        "n_positive": 30,
+        "n_negative": 30,
+        "provider": "mock",
+        "n_batches": 4,
+        "summary": "Positive themes: coffee, filter, maker, water, espresso\nNegative themes: coffee, coffeemaker, cup, espresso, pot\nSuggested action: Review the negative themes above first. (offline mock summary, not an LLM)"
+    },
+    "sv-500": {
+        "product_id": "sv-500",
+        "product_name": "SnapView Compact Digital Camera",
+        "n_reviews": 60,
+        "n_positive": 30,
+        "n_negative": 30,
+        "provider": "mock",
+        "n_batches": 4,
+        "summary": "Positive themes: camera, great, len, use, way\nNegative themes: camera, scanner, well, more, picture\nSuggested action: Review the negative themes above first. (offline mock summary, not an LLM)"
+    }
+}

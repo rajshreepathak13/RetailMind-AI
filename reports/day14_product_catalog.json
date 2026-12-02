@@ -1,0 +1,119 @@
+{
+    "products": [
+        {
+            "id": "sw-100",
+            "name": "SoundWave Pro Wireless Headphones",
+            "category": "Headphones",
+            "description": "Over-ear Bluetooth headphones with active noise cancellation and a 30-hour battery.",
+            "features": [
+                "Active noise cancellation",
+                "30-hour battery life",
+                "Bluetooth 5.3",
+                "Foldable design"
+            ],
+            "price_usd": 89.99,
+            "warranty_months": 12,
+            "keywords": [
+                "headphone",
+                "headphones",
+                "earbuds",
+                "earphones",
+                "headset"
+            ],
+            "visual": "matte black over-ear wireless headphones"
+        },
+        {
+            "id": "pt-200",
+            "name": "PageTurner E-Reader",
+            "category": "E-readers",
+            "description": "6.8-inch glare-free e-ink e-reader with an adjustable warm light and weeks of battery life.",
+            "features": [
+                "Glare-free e-ink screen",
+                "Adjustable warm light",
+                "Weeks of battery life",
+                "Waterproof (IPX8)"
+            ],
+            "price_usd": 129.99,
+            "warranty_months": 12,
+            "keywords": [
+                "kindle",
+                "e-reader",
+                "ereader",
+                "e-book",
+                "ebook"
+            ],
+            "visual": "slim e-ink e-reader with a blank screen"
+        },
+        {
+            "id": "cm-300",
+            "name": "ChargeMate 20K Power Bank",
+            "category": "Chargers and batteries",
+            "description": "20,000 mAh portable charger with fast USB-C charging for phones and tablets.",
+            "features": [
+                "20,000 mAh capacity",
+                "USB-C fast charging",
+                "Charges 3 devices at once",
+                "LED battery indicator"
+            ],
+            "price_usd": 39.99,
+            "warranty_months": 18,
+            "keywords": [
+                "charger",
+                "power bank",
+                "charging cable",
+                "usb cable"
+            ],
+            "visual": "compact white portable power bank with a USB-C cable"
+        },
+        {
+            "id": "hb-400",
+            "name": "HomeBrew 12-Cup Coffee Maker",
+            "category": "Kitchen appliances",
+            "description": "Programmable 12-cup drip coffee maker with a built-in grinder and auto shut-off.",
+            "features": [
+                "24-hour programmable timer",
+                "Built-in burr grinder",
+                "Reusable filter",
+                "Auto shut-off"
+            ],
+            "price_usd": 99.99,
+            "warranty_months": 24,
+            "keywords": [
+                "coffee maker",
+                "coffeemaker",
+                "coffee pot",
+                "espresso",
+                "drip coffee"
+            ],
+            "visual": "stainless steel drip coffee maker with a glass carafe"
+        },
+        {
+            "id": "sv-500",
+            "name": "SnapView Compact Digital Camera",
+            "category": "Cameras",
+            "description": "20-megapixel pocket camera with 5x optical zoom and 4K video.",
+            "features": [
+                "20 MP sensor",
+                "5x optical zoom",
+                "4K video",
+                "Wi-Fi photo transfer"
+            ],
+            "price_usd": 249.99,
+            "warranty_months": 12,
+            "keywords": [
+                "camera",
+                "cameras",
+                "lens",
+                "megapixel"
+            ],
+            "visual": "compact silver digital camera"
+        }
+    ],
+    "policies": {
+        "Returns": "Items can be returned within 30 days of delivery in original condition. Return shipping is free for defective items. Refunds are issued to the original payment method within 5-7 business days after we receive the item.",
+        "Shipping": "Standard shipping takes 3-5 business days. Orders over $50 ship free. Express shipping (1-2 business days) costs $12.99. Tracking details are emailed once an order ships.",
+        "Warranty": "Every product has a limited warranty against manufacturing defects. The warranty length is listed on each product. It does not cover accidental damage or water damage unless the product is rated for it.",
+        "Payments": "We accept major credit and debit cards and digital wallets. Charges are made when an order ships.",
+        "Support hours": "The RetailMind assistant is available 24/7. Human agents are available Monday to Friday, 9am to 6pm, and can be reached by asking the assistant to connect you."
+    }
+}

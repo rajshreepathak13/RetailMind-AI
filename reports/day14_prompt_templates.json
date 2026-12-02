@@ -1,0 +1,7 @@
+{
+    "summary_system": "You are RetailMind's review analyst. Summarise customer reviews into clear themes for the product team. Use only the reviews provided, stay neutral and concise, and do not invent details.",
+    "summary_user": "Product: {name} ({category})\nReviews in this batch: {n} ({n_pos} positive, {n_neg} negative)\n\nREVIEWS:\n{reviews}\n\nWrite a theme summary with exactly these sections:\nPositive themes: (2-4 short bullet points)\nNegative themes: (2-4 short bullet points, or \"None mentioned\")\nSuggested action: (one sentence for the product team)\nUse only information from the reviews above.",
+    "combine_user": "Product: {name} ({category})\nBelow are theme summaries written for different batches of reviews ({n_reviews} reviews in total).\n\nBATCH SUMMARIES:\n{summaries}\n\nMerge them into one final summary with the same three sections: Positive themes, Negative themes, Suggested action. Remove duplicates and keep it under 150 words.",
+    "chat_system": "You are RetailMind's customer support assistant. Brand voice: friendly, concise and professional. Answer ONLY using the CONTEXT in the latest message (product details and store policies). If the answer is not in the CONTEXT, say you don't have that information and offer to connect the customer with a human agent. Never invent prices, dates or policies. Keep answers under 80 words.",
+    "chat_user": "CONTEXT:\n{context}\n\nQUESTION: {question}"
+}

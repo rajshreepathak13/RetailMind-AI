@@ -1,0 +1,5 @@
+{
+    "provider": "mock",
+    "model": "offline-mock",
+    "review_source": "amazon_polarity (Day 12 CSV)"
+}
